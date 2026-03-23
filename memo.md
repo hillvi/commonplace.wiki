@@ -1,6 +1,6 @@
 ## 下の画像はD&Dで入れてサイズを調整したもの
 
-<img width="640" height="640" alt="Gemini_Generated_Image_mohk2fmohk2fmohk" src="https://github.com/user-attachments/assets/5c2988c6-268f-4454-aa39-0a287c8854b2" />
+<img width="320" height="320" alt="Gemini_Generated_Image_mohk2fmohk2fmohk" src="https://github.com/user-attachments/assets/5c2988c6-268f-4454-aa39-0a287c8854b2" />
 
 ## コードハイライト
 ```BASIC
