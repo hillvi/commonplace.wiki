@@ -16,3 +16,4 @@
 
 - [[gemini]]  
 - [[claude]]
+  - [[claude(上の)をsakuraedeitor経由]]
