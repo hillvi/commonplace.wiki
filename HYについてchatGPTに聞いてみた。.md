@@ -151,7 +151,7 @@ Python → 実務
 FizzBuzz
 
 Hy
-'''lisp
+```lisp
 (for [i (range 1 21)]
   (print
     (cond
