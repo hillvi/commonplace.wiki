@@ -222,13 +222,12 @@ while True:
         window["-OUT-"].update("こんにちは " + values["-NAME-"])
 
 window.close()
-'''
-
+```
 2 Hy版
 
 同じものを Hy で書くとこうなります。
 
-'''lisp
+```lisp
 (import tkeasygui :as eg)
 
 (setv layout
@@ -252,7 +251,7 @@ window.close()
                (+ "こんにちは " (get values "-NAME-")))))
 
 (.close window)
-'''
+```
 見るポイント
 
 Hyの特徴が出てます。
@@ -277,15 +276,15 @@ Hyの面白い書き方（少しLispっぽく）
 例えばリスト作る部分。
 
 Python
-'''python
+```python
 layout = [
     [eg.Text("名前")],
     [eg.Input(key="-NAME-")]
 ]
-'''
+```
 
 Hy
-'''lisp
+```lisp
 (setv layout
  [
   [(eg.Text "名前")]
