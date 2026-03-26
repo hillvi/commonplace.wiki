@@ -13,22 +13,19 @@ Hy を使う利点
 
 例：Pythonの requests を呼ぶ
 
-```lisp
 Hy
+```lisp
 (import requests)
-
 (setv r (requests.get "https://api.github.com"))
-
 (print (.json r))
 ```
-```python
-Python
 
+Python
+```python
 import requests
 
 r = requests.get("https://api.github.com")
 print(r.json())
-
 ```
 
 違いは構文だけで、
@@ -80,7 +77,6 @@ Hy
 
 ```lisp
 (import pandas)
-
 (setv df (pandas.read_csv "data.csv"))
 
 (print (.sum df["sales"]))
