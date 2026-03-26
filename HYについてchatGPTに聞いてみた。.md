@@ -13,19 +13,23 @@ Hy を使う利点
 
 例：Pythonの requests を呼ぶ
 
+```lisp
 Hy
 (import requests)
 
 (setv r (requests.get "https://api.github.com"))
 
 (print (.json r))
-
+```
+```python
 Python
 
 import requests
 
 r = requests.get("https://api.github.com")
 print(r.json())
+
+```
 
 違いは構文だけで、
 実行されるコードはPythonです。
@@ -38,14 +42,17 @@ Pythonは 構文拡張ができない
 Hyは 言語を拡張できる
 
 Hy マクロ例
+'''lisp
 (defmacro unless [cond body]
   `(if (not ~cond)
        ~body))
+```
 
 使う
-
+'''lisp
 (unless (= x 10)
   (print "x is not 10"))
+```
 
 Pythonでは不可能です。
 
@@ -56,29 +63,36 @@ Pythonでは不可能です。
 例：リスト処理
 
 Hy
+```
 (print (list (map (fn [x] (* x x)) (range 10))))
+```
 
 Python
-
+```python
 print(list(map(lambda x: x*x, range(10))))
+```
 
 Hyの方が 関数型言語に近い表現になります。
 
 実例（実用）
 CSV集計
 Hy
+
+```lisp
 (import pandas)
 
 (setv df (pandas.read_csv "data.csv"))
 
 (print (.sum df["sales"]))
+```
 
 Python
-
+```python
 import pandas as pd
 
 df = pd.read_csv("data.csv")
 print(df["sales"].sum())
+```
 
 Pythonライブラリを ほぼそのまま呼べます
 
@@ -87,6 +101,7 @@ Pythonライブラリを ほぼそのまま呼べます
 あなたがよく触る PySide6 も普通に使えます。
 
 Hy
+```lisp
 (import sys
         [PySide6.QtWidgets [QApplication QWidget]])
 
@@ -96,6 +111,8 @@ Hy
 (.show w)
 
 (.exec app)
+```
+
 どんな人に向く？
 
 Hyが向く人
@@ -138,6 +155,7 @@ Python → 実務
 FizzBuzz
 
 Hy
+'''lisp
 (for [i (range 1 21)]
   (print
     (cond
@@ -145,6 +163,7 @@ Hy
       (= (% i 3) 0) "Fizz"
       (= (% i 5) 0) "Buzz"
       True i)))
+```
 私の本音
 
 Hyは メイン言語にはならないですが
@@ -185,6 +204,7 @@ TkEasyGUI は PySimpleGUI 系の簡単GUIライブラリなので、Hyでもか�
 
 まず普通のPython。
 
+```python
 import tkeasygui as eg
 
 layout = [
@@ -206,10 +226,13 @@ while True:
         window["-OUT-"].update("こんにちは " + values["-NAME-"])
 
 window.close()
+'''
+
 2 Hy版
 
 同じものを Hy で書くとこうなります。
 
+'''lisp
 (import tkeasygui :as eg)
 
 (setv layout
@@ -233,6 +256,7 @@ window.close()
                (+ "こんにちは " (get values "-NAME-")))))
 
 (.close window)
+'''
 見るポイント
 
 Hyの特徴が出てます。
@@ -257,19 +281,21 @@ Hyの面白い書き方（少しLispっぽく）
 例えばリスト作る部分。
 
 Python
-
+'''python
 layout = [
     [eg.Text("名前")],
     [eg.Input(key="-NAME-")]
 ]
+'''
 
 Hy
-
+'''lisp
 (setv layout
  [
   [(eg.Text "名前")]
   [(eg.Input :key "-NAME-")]
  ])
+```
 
 Pythonのリスト構造がほぼそのまま使えます。
 
