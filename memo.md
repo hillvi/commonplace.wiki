@@ -4,9 +4,9 @@
 
 ## 青空文庫作品覚書
 
-オーヘンリー／最後の一枚の葉　https://www.hyuki.com/trans/leaf.html
-BGM 太田裕美　最後の一葉　https://www.youtube.com/watch?v=alQ8qIN7MOE&list=RDalQ8qIN7MOE&start_radio=1
-朗読　https://www.youtube.com/watch?v=UokUvqbfEVc
+オーヘンリー／最後の一枚の葉　https://www.hyuki.com/trans/leaf.html  
+BGM 太田裕美　最後の一葉　https://www.youtube.com/watch?v=alQ8qIN7MOE&list=RDalQ8qIN7MOE&start_radio=1  
+朗読　https://www.youtube.com/watch?v=UokUvqbfEVc  
 翻訳者の結城博さんはプログラムの世界でも著名な方で数学関連でもいろいろ著作があります。
 
 ## 下の画像はD&Dで入れてサイズを調整したもの
