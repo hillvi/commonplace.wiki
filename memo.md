@@ -2,6 +2,8 @@
 ----
 [[HOME]]
 
+## f#学習でmicrosoft learnのドキュメントをもっと見よう
+
 ## 青空文庫作品覚書
 
 オーヘンリー／最後の一枚の葉　https://www.hyuki.com/trans/leaf.html  
