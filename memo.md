@@ -7,7 +7,7 @@
 
 ## [L-System](https://ja.wikipedia.org/wiki/L-system)
 
-‐ フラクタルファンとしては深堀しないわけにはいかない
+- フラクタルファンとしては深堀しないわけにはいかない
 
 ## f#学習でmicrosoft learnのドキュメントをもっと見よう
 
