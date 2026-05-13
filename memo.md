@@ -2,6 +2,12 @@
 ----
 [[HOME]]
 
+## inkscape
+- あんまり触る機械無かったけど面白い機能がいろいろあるようになったみたいなので深堀する
+1. https://ja.wikipedia.org/wiki/Inkscape
+1. https://inkscape.paix.jp/manual/extention/rendering/lsystem/
+ - vectorグラフィックスができるとか動画埋め込みのスライド作成とかできるみたい
+
 ## github pagesでコメント欄をつくるなら
 - まずは **Cusdis** を入れてみよう
 
