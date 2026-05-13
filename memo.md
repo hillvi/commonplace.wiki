@@ -2,6 +2,10 @@
 ----
 [[HOME]]
 
+## [L-System](https://ja.wikipedia.org/wiki/L-system)
+
+‐ フラクタルファンとしては深堀しないわけにはいかない
+
 ## f#学習でmicrosoft learnのドキュメントをもっと見よう
 
 ## 青空文庫作品覚書
