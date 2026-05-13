@@ -2,7 +2,8 @@
 ----
 [[HOME]]
 
-## github pagesでコメント欄をつくるならまずは **Cusdis** を入れてみよう
+## github pagesでコメント欄をつくるなら
+- まずは **Cusdis** を入れてみよう
 
 ## [L-System](https://ja.wikipedia.org/wiki/L-system)
 
