@@ -3,7 +3,7 @@
 [[HOME]]
 
 ## f#のaccdbを開くコード　copilotで作らせた奴 特にdbエンジン入れなくても64-64環境だと動いた
-```f#
+```fsharp
 #r "nuget: Dapper"
 #r "nuget: System.Data.OleDb"
 
