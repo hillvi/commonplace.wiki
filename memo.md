@@ -2,7 +2,7 @@
 ----
 [[HOME]]
 
-## windows terminalを使う小尾tも多くなると思うので powershellについても習熟しておく
+## windows terminalを使うのも多くなると思うので powershellについても習熟しておく
  - out-gridview とか憶えない手はないよな
 
 ## f#のaccdbを開くコード　copilotで作らせた奴 特にdbエンジン入れなくても64-64環境だと動いた
