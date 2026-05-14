@@ -3,6 +3,39 @@
 [[HOME]]
 
 ## f#のaccdbを開くコード　copilotで作らせた奴 特にdbエンジン入れなくても64-64環境だと動いた
+```f#
+#r "nuget: Dapper"
+#r "nuget: System.Data.OleDb"
+
+open System
+open System.Data
+open System.Data.OleDb
+open Dapper
+
+// Access の接続文字列
+let connStr =
+    @"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=C:\access\test.accdb"
+
+// Example テーブルの型
+type Example = {
+    Id: int
+    Name: string
+    Value: int
+}
+
+// SELECT 実行
+use conn = new OleDbConnection(connStr)
+conn.Open()
+
+let rows =
+    conn.Query<Example>("SELECT [管理連番] as [Id],[名前] as [Name],[値] as [Value] FROM [Example]")
+    |> Seq.toList
+
+// レコード単位で表示
+for r in rows do
+    printfn "%A" r
+
+```
  - 自宅の環境でどうなるのか実験をする(5/15から週末まで)
 
 ## inkscape
