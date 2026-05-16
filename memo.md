@@ -40,6 +40,8 @@ for r in rows do
 
 ```
  - 自宅の環境でどうなるのか実験をする(5/15から週末まで)
+ - 32bitアリアス dot32を用意して解決
+ - 今後のためにbombe用のルーチンは用意する
 
 ## inkscape
 - あんまり触る機会無かったけど面白い機能がいろいろあるようになったみたいなので深堀する
@@ -58,6 +60,9 @@ for r in rows do
 
 ## 青空文庫作品覚書
 
+スマホ用i読書すすめる（縦書きで読む)  
+PC用の安心して見れるサイトも紹介する
+絵本があったはず  
 オーヘンリー／最後の一枚の葉　https://www.hyuki.com/trans/leaf.html  
 BGM 太田裕美　最後の一葉　https://www.youtube.com/watch?v=alQ8qIN7MOE&list=RDalQ8qIN7MOE&start_radio=1  
 朗読　https://www.youtube.com/watch?v=UokUvqbfEVc  
