@@ -62,7 +62,9 @@ for r in rows do
 
 スマホ用i読書すすめる（縦書きで読む)  
 PC用の安心して見れるサイトも紹介する
-絵本があったはず  
+ビアトリクス・ポター作『ねこぬこタムのはなし』 https://puboo.jp/book/read/33401/138576　朗読　https://www.youtube.com/watch?v=glIdYthnqQw
+BGM 踊る子猫　ルロイアンダーソン https://www.youtube.com/watch?v=QbFW4-oGH5w&list=RDQbFW4-oGH5w&start_radio=1
+※現代の通りに訳すとワルツを踊る猫　だしアンダーソンはアンデルセンだから童話向けか　
 オーヘンリー／最後の一枚の葉　https://www.hyuki.com/trans/leaf.html  
 BGM 太田裕美　最後の一葉　https://www.youtube.com/watch?v=alQ8qIN7MOE&list=RDalQ8qIN7MOE&start_radio=1  
 朗読　https://www.youtube.com/watch?v=UokUvqbfEVc  
