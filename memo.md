@@ -2,6 +2,9 @@
 ----
 [[HOME]]
 
+## instagramで良かったもの
+ - [ダブルメッシュクロス](https://www.instagram.com/reels/DZAAESSBmDd/)
+
 ## windows terminalを使うのも多くなると思うので powershellについても習熟しておく
  - out-gridview とか憶えない手はないよな
  - babashkaとの連携やjqを使うのとf#とのコラボはハマりそう
