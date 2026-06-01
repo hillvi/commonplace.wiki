@@ -4,6 +4,7 @@
 
 ## instagramで良かったもの
  - [ダブルメッシュクロス](https://www.instagram.com/reels/DZAAESSBmDd/)
+ - [手書きメモのアイコンの書き方](https://www.instagram.com/reels/DWsMvSOk66j/)
 
 ## windows terminalを使うのも多くなると思うので powershellについても習熟しておく
  - out-gridview とか憶えない手はないよな
