@@ -4,6 +4,7 @@
 
 ## windows terminalを使うのも多くなると思うので powershellについても習熟しておく
  - out-gridview とか憶えない手はないよな
+ - babashkaとの連携やjqを使うのとf#とのコラボはハマりそう
 
 ## f#のaccdbを開くコード　copilotで作らせた奴 特にdbエンジン入れなくても64-64環境だと動いた
 ```fsharp
@@ -42,6 +43,12 @@ for r in rows do
  - 自宅の環境でどうなるのか実験をする(5/15から週末まで)
  - 32bitアリアス dot32を用意して解決
  - 今後のためにbombe用のルーチンは用意する
+
+## f#でデータベース
+
+ - 基本dapperを使うよね
+ - この記事を熟読して身につけよう
+ - [集合指向への頭の切り替え](https://qiita.com/ryucciarati/items/4b8c45f5c09295b6ff01)
 
 ## inkscape
 - あんまり触る機会無かったけど面白い機能がいろいろあるようになったみたいなので深堀する
